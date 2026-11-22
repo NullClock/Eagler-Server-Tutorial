@@ -1,4 +1,5 @@
 # How to make an Eaglercraft server:<br> A Comprehensive tutorial
+### If you have ANY question or need help at all please feel free to open an issue in the [issues page](https://github.com/NullClock/Eagler-Server-Tutorial/issues)!
 So you want to make an [Eaglercraft](https://eaglercraft.com/) server? That's great. I'm here to help!<br>
 Every server version has a slightly different process and all of them will be properly described here. As of April 2025, there are 3 major versions:
 
